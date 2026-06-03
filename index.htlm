@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King House Inmobiliaria | Andrés García</title>
+    <style>
+        :root {
+            --gold: #d4af37;
+            --black: #0f0f0f;
+            --white: #ffffff;
+        }
+        body {
+            background-color: var(--black);
+            color: var(--white);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+        header {
+            padding: 30px;
+            border-bottom: 1px solid var(--gold);
+        }
+        .logo-img {
+            max-width: 200px;
+            margin-bottom: 10px;
+        }
+        .hero {
+            padding: 100px 20px;
+            background: radial-gradient(circle, #222 0%, #0f0f0f 100%);
+        }
+        h1 { font-size: 2.5rem; color: var(--gold); }
+        .cta-button {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--black);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            padding: 15px;
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- Aquí se cargará tu logo -->
+        <img src="logo KH.PNG" alt="King House Inmobiliaria" class="logo-img">
+        <div><strong>Andrés García</strong> | +52 81 2347 1143</div>
+    </header>
+
+    <section class="hero">
+        <h1>Te Quitamos la Deuda de tu Casa</h1>
+        <p>Soluciones rápidas, legales y transparentes para recuperar tu tranquilidad.</p>
+        <a href="https://wa.me/528123471143" class="cta-button">ASESORÍA GRATUITA</a>
+    </section>
+
+    <a href="https://wa.me/528123471143" class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="30" alt="WhatsApp">
+    </a>
+
+    <footer>
+        <p>© 2024 King House Inmobiliaria</p>
+    </footer>
+
+</body>
+</html>
